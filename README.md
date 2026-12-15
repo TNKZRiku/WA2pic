@@ -10,7 +10,7 @@
 
 ## 在线体验 / 本地使用
 
-- **GitHub Pages**：仓库开启 Pages 后访问 `https://<你的用户名>.github.io/<仓库名>/`。
+- **GitHub Pages**：仓库开启 Pages 后访问 `https://tnkzriku.github.io/WA2pic/`。
 - **本地**：用 Chrome、Edge、Firefox 或 Safari 直接打开 `white-album-2-title-studio.html`。
 - 页面不联网、不上传照片，全部计算在本地完成；官方透明 Logo 已内嵌在 HTML 中。
 
